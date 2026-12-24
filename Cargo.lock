@@ -623,9 +623,9 @@ dependencies = [
 
 [[package]]
 name = "markdown2pdf"
-version = "1.6.3"
+version = "1.6.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "affdb386cff417c4a8ade40ec8897844f08ad56ae1c73d1c53caf6b1eb35b0bd"
+checksum = "c6615bc7983ed82d3269078d429de1632b7c62eed5554a9ebdd077dd74810ea1"
 dependencies = [
  "clap",
  "hyphenation",
